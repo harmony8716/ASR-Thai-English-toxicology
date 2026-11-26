@@ -1,0 +1,15 @@
+# Python 3.11.7, Linux, CUDA 12.6
+--extra-index-url https://download.pytorch.org/whl/cu126
+torch==2.8.0+cu126
+torchaudio==2.8.0+cu126
+# NeMo 2.8.0rc0 at the training revision.
+nemo_toolkit[asr,cu12] @ git+https://github.com/NVIDIA/NeMo.git@907edfd86e75b9d35e643cde41aa9b18f17d504a
+omegaconf==2.3.0
+numpy==2.4.6
+scipy==1.17.1
+soundfile==0.14.0
+pythainlp==5.3.4
+rapidfuzz==3.14.6
+sentencepiece==0.2.2
+kenlm==0.3.0
+transformers==5.20.1
